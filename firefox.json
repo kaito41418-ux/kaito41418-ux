@@ -1,0 +1,276 @@
+[
+  {
+    "area": "Domain",
+    "result": "registered",
+    "observation": "firefox.com",
+    "source": "https://rdap.verisign.com/com/v1/domain/firefox.com",
+    "checked_utc": "2026-12-03T09:21:51+00:00"
+  },
+  {
+    "area": "GitHub",
+    "result": "taken",
+    "observation": "@Firefox",
+    "source": "https://github.com/Firefox",
+    "checked_utc": "2026-12-03T09:21:52+00:00"
+  },
+  {
+    "area": "Instagram",
+    "result": "taken",
+    "observation": "Firefox (@firefox) • Instagram photos and videos",
+    "source": "https://www.instagram.com/firefox/",
+    "checked_utc": "2026-12-03T09:21:52+00:00"
+  },
+  {
+    "area": "TikTok",
+    "result": "unconfirmed",
+    "observation": "No exact public profile identity in the page title.",
+    "source": "https://www.tiktok.com/@firefox",
+    "checked_utc": "2026-12-03T09:21:53+00:00"
+  },
+  {
+    "area": "US App Store search",
+    "result": "search results",
+    "observation": "39 results returned",
+    "source": "https://itunes.apple.com/search?term=firefox&entity=software&country=us&limit=50",
+    "checked_utc": "2026-12-03T09:21:53+00:00"
+  },
+  {
+    "area": "US App Store",
+    "result": "contains name",
+    "observation": "Firefox Fast & Private Browser",
+    "source": "https://apps.apple.com/us/app/firefox-fast-private-browser/id989804926?uo=4",
+    "checked_utc": "2026-12-03T09:21:53+00:00",
+    "store_id": 989804926
+  },
+  {
+    "area": "US App Store",
+    "result": "contains name",
+    "observation": "Firefox Focus: Privacy browser",
+    "source": "https://apps.apple.com/us/app/firefox-focus-privacy-browser/id1055677337?uo=4",
+    "checked_utc": "2026-12-03T09:21:53+00:00",
+    "store_id": 1055677337
+  },
+  {
+    "area": "US Google Play",
+    "result": "contains name",
+    "observation": "Firefox Fast & Private Browser",
+    "source": "https://play.google.com/store/apps/details?id=org.mozilla.firefox&hl=en&gl=US",
+    "checked_utc": "2026-12-03T09:21:54+00:00",
+    "package": "org.mozilla.firefox"
+  },
+  {
+    "area": "Canadian trademarks",
+    "result": "query",
+    "observation": "15 of 15 search hits returned",
+    "source": "https://ised-isde.canada.ca/cipo/trademark-search/srch",
+    "checked_utc": "2026-12-03T09:21:54+00:00",
+    "query": "firefox"
+  },
+  {
+    "area": "Canadian trademarks",
+    "result": "exact title",
+    "observation": "FIREFOX",
+    "source": "https://ised-isde.canada.ca/cipo/trademark-search/1858436?lang=eng",
+    "checked_utc": "2026-12-03T09:21:54+00:00",
+    "application": "1858436",
+    "registration": "TMA1058388",
+    "status": "REGISTERED",
+    "nice_classes": [
+      7
+    ]
+  },
+  {
+    "area": "Canadian trademarks",
+    "result": "exact title",
+    "observation": "FIREFOX",
+    "source": "https://ised-isde.canada.ca/cipo/trademark-search/0533094?lang=eng",
+    "checked_utc": "2026-12-03T09:21:55+00:00",
+    "application": "0533094",
+    "registration": null,
+    "status": "ABANDONED",
+    "nice_classes": [
+      6,
+      7,
+      8,
+      11,
+      12
+    ]
+  },
+  {
+    "area": "Canadian trademarks",
+    "result": "exact title",
+    "observation": "FIREFOX",
+    "source": "https://ised-isde.canada.ca/cipo/trademark-search/1471412?lang=eng",
+    "checked_utc": "2026-12-03T09:21:55+00:00",
+    "application": "1471412",
+    "registration": "TMA842275",
+    "status": "REGISTERED",
+    "nice_classes": [
+      7
+    ]
+  },
+  {
+    "area": "Canadian trademarks",
+    "result": "exact title",
+    "observation": "FIREFOX",
+    "source": "https://ised-isde.canada.ca/cipo/trademark-search/0502401?lang=eng",
+    "checked_utc": "2026-12-03T09:21:55+00:00",
+    "application": "0502401",
+    "registration": null,
+    "status": "ABANDONED",
+    "nice_classes": [
+      17
+    ]
+  },
+  {
+    "area": "Canadian trademarks",
+    "result": "exact title",
+    "observation": "FIREFOX",
+    "source": "https://ised-isde.canada.ca/cipo/trademark-search/1148287?lang=eng",
+    "checked_utc": "2026-12-03T09:21:55+00:00",
+    "application": "1148287",
+    "registration": "TMA604786",
+    "status": "EXPUNGED",
+    "nice_classes": [
+      1,
+      37
+    ]
+  },
+  {
+    "area": "Canadian trademarks",
+    "result": "exact title",
+    "observation": "FIREFOX",
+    "source": "https://ised-isde.canada.ca/cipo/trademark-search/1475278?lang=eng",
+    "checked_utc": "2026-12-03T09:21:55+00:00",
+    "application": "1475278",
+    "registration": "TMA810381",
+    "status": "REGISTERED",
+    "nice_classes": [
+      9,
+      38
+    ]
+  },
+  {
+    "area": "Canadian trademarks",
+    "result": "exact title",
+    "observation": "FIREFOX",
+    "source": "https://ised-isde.canada.ca/cipo/trademark-search/2117130?lang=eng",
+    "checked_utc": "2026-12-03T09:21:56+00:00",
+    "application": "2117130",
+    "registration": "TMA1207412",
+    "status": "REGISTERED",
+    "nice_classes": [
+      12
+    ]
+  },
+  {
+    "area": "Canadian trademarks",
+    "result": "exact title",
+    "observation": "FIREFOX",
+    "source": "https://ised-isde.canada.ca/cipo/trademark-search/1669426?lang=eng",
+    "checked_utc": "2026-12-03T09:21:56+00:00",
+    "application": "1669426",
+    "registration": "TMA981772",
+    "status": "REGISTERED",
+    "nice_classes": [
+      9
+    ]
+  },
+  {
+    "area": "Canadian trademarks",
+    "result": "exact title",
+    "observation": "FIREFOX",
+    "source": "https://ised-isde.canada.ca/cipo/trademark-search/1822116?lang=eng",
+    "checked_utc": "2026-12-03T09:21:56+00:00",
+    "application": "1822116",
+    "registration": null,
+    "status": "ABANDONED SECTION 36",
+    "nice_classes": [
+      5
+    ]
+  },
+  {
+    "area": "Canadian trademarks",
+    "result": "contains name",
+    "observation": "FIREFOX DESIGN",
+    "source": "https://ised-isde.canada.ca/cipo/trademark-search/1669427?lang=eng",
+    "checked_utc": "2026-12-03T09:21:56+00:00",
+    "application": "1669427",
+    "registration": "TMA981771",
+    "status": "REGISTERED",
+    "nice_classes": [
+      9
+    ]
+  },
+  {
+    "area": "Canadian trademarks",
+    "result": "contains name",
+    "observation": "FIREFOX DESIGN",
+    "source": "https://ised-isde.canada.ca/cipo/trademark-search/1475280?lang=eng",
+    "checked_utc": "2026-12-03T09:21:56+00:00",
+    "application": "1475280",
+    "registration": "TMA810382",
+    "status": "REGISTERED",
+    "nice_classes": [
+      9,
+      38,
+      42
+    ]
+  },
+  {
+    "area": "Canadian trademarks",
+    "result": "contains name",
+    "observation": "Firefox Enterprises",
+    "source": "https://ised-isde.canada.ca/cipo/trademark-search/1757917?lang=eng",
+    "checked_utc": "2026-12-03T09:21:56+00:00",
+    "application": "1757917",
+    "registration": null,
+    "status": "ABANDONED SECTION 36",
+    "nice_classes": [
+      37,
+      41,
+      42
+    ]
+  },
+  {
+    "area": "Canadian trademarks",
+    "result": "contains name",
+    "observation": "Firefox Enterprises",
+    "source": "https://ised-isde.canada.ca/cipo/trademark-search/1699700?lang=eng",
+    "checked_utc": "2026-12-03T09:21:57+00:00",
+    "application": "1699700",
+    "registration": null,
+    "status": "ABANDONED SECTION 36",
+    "nice_classes": []
+  },
+  {
+    "area": "Canadian trademarks",
+    "result": "contains name",
+    "observation": "FIREFOX FIRE PROTECTION",
+    "source": "https://ised-isde.canada.ca/cipo/trademark-search/2413264?lang=eng",
+    "checked_utc": "2026-12-03T09:21:57+00:00",
+    "application": "2413264",
+    "registration": "TMA1441969",
+    "status": "REGISTERED",
+    "nice_classes": [
+      9,
+      37,
+      42
+    ]
+  },
+  {
+    "area": "Canadian trademarks",
+    "result": "contains name",
+    "observation": "88 FIREFOX FIRE PROTECTION, LLC",
+    "source": "https://ised-isde.canada.ca/cipo/trademark-search/2351783?lang=eng",
+    "checked_utc": "2026-12-03T09:21:57+00:00",
+    "application": "2351783",
+    "registration": "TMA1381011",
+    "status": "REGISTERED",
+    "nice_classes": [
+      9,
+      37,
+      42
+    ]
+  }
+]
