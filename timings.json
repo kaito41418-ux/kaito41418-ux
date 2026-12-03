@@ -1,0 +1,46 @@
+{
+  "en": [
+    {
+      "start_s": 0.6,
+      "end_s": 4.976,
+      "line": "Atlas has a room of twenty-three people. How likely is a shared birthday?"
+    },
+    {
+      "start_s": 8.2,
+      "end_s": 13.338,
+      "line": "Assume birthdays are independent and equally likely across three hundred sixty-five days."
+    },
+    {
+      "start_s": 16.0,
+      "end_s": 21.541,
+      "line": "First find the chance that every birthday is different. Each new person has one fewer day available."
+    },
+    {
+      "start_s": 24.0,
+      "end_s": 29.002,
+      "line": "Subtract that chance from one. A shared birthday is just over fifty percent likely."
+    }
+  ],
+  "es": [
+    {
+      "start_s": 0.6,
+      "end_s": 5.688,
+      "line": "Atlas tiene una sala con veintitrés personas. ¿Qué probabilidad hay de que dos compartan cumpleaños?"
+    },
+    {
+      "start_s": 8.2,
+      "end_s": 13.319,
+      "line": "Supongamos que los cumpleaños son independientes y que los trescientos sesenta y cinco días son igual de probables."
+    },
+    {
+      "start_s": 16.0,
+      "end_s": 21.634,
+      "line": "Primero calculamos la probabilidad de que todos sean distintos. Para cada persona nueva queda un día menos."
+    },
+    {
+      "start_s": 24.0,
+      "end_s": 29.806,
+      "line": "Calculamos uno menos ese valor. La probabilidad de compartir cumpleaños supera por poco el cincuenta por ciento."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "start_s": 0.57,
+    "end_s": 4.98,
+    "raw": "godless has a room of twenty three people how likely is a shared birthday"
+  },
+  {
+    "start_s": 8.19,
+    "end_s": 13.35,
+    "raw": "assume birthdays are independent and equally likely across three hundred sixty five days"
+  },
+  {
+    "start_s": 15.99,
+    "end_s": 21.54,
+    "raw": "first find the chance that every birthday is different each new person has one fewer day available"
+  },
+  {
+    "start_s": 23.97,
+    "end_s": 29.01,
+    "raw": "subtract that chance from one a shared birthdays just over fifty per cent likely"
+  }
+]

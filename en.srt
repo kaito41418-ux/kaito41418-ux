@@ -1,0 +1,15 @@
+1
+00:00:00,600 --> 00:00:04,976
+Atlas has a room of twenty-three people. How likely is a shared birthday?
+
+2
+00:00:08,200 --> 00:00:13,338
+Assume birthdays are independent and equally likely across three hundred sixty-five days.
+
+3
+00:00:16,000 --> 00:00:21,541
+First find the chance that every birthday is different. Each new person has one fewer day available.
+
+4
+00:00:24,000 --> 00:00:29,002
+Subtract that chance from one. A shared birthday is just over fifty percent likely.

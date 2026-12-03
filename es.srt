@@ -1,0 +1,15 @@
+1
+00:00:00,600 --> 00:00:05,688
+Atlas tiene una sala con veintitrés personas. ¿Qué probabilidad hay de que dos compartan cumpleaños?
+
+2
+00:00:08,200 --> 00:00:13,319
+Supongamos que los cumpleaños son independientes y que los trescientos sesenta y cinco días son igual de probables.
+
+3
+00:00:16,000 --> 00:00:21,634
+Primero calculamos la probabilidad de que todos sean distintos. Para cada persona nueva queda un día menos.
+
+4
+00:00:24,000 --> 00:00:29,806
+Calculamos uno menos ese valor. La probabilidad de compartir cumpleaños supera por poco el cincuenta por ciento.

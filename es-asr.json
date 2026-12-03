@@ -1,0 +1,22 @@
+[
+  {
+    "start_s": 0.6,
+    "end_s": 5.7,
+    "raw": "atlas tiene una sala con veintitr\u00e9s personas qu\u00e9 probabilidad hay de que los compartan cumplea\u00f1os"
+  },
+  {
+    "start_s": 8.19,
+    "end_s": 13.35,
+    "raw": "supongamos que los cumplea\u00f1os son independientes y que los trescientos sesenta y cinco d\u00edas son igual de probables"
+  },
+  {
+    "start_s": 15.96,
+    "end_s": 21.63,
+    "raw": "primero calculamos la probabilidad de que todos sean distintos para cada persona nueva que era un d\u00eda menos"
+  },
+  {
+    "start_s": 23.97,
+    "end_s": 29.85,
+    "raw": "calculamos uno menos se serrador la probabilidad de compartir cumplea\u00f1os supera por poco el cincuenta porciento"
+  }
+]
