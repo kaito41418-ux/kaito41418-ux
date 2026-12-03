@@ -1,0 +1,15 @@
+{
+  "source": "source.mp4",
+  "start": 8.84,
+  "end": 17.48,
+  "method": "content",
+  "reason": "These sentences give the two travel times, then use their sum to derive the average speed. The source has no viewer-retention data.",
+  "captions": [
+    "The first kilometer takes twenty minutes. The second takes ten.",
+    "Two kilometers in half an hour gives four kilometers per hour."
+  ],
+  "formats": [
+    "vertical.mp4",
+    "square.mp4"
+  ]
+}
